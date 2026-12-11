@@ -52,10 +52,10 @@ section{padding:92px 0;border-bottom:3px solid var(--ink)}
 /* Hero */
 .hero{background:var(--pea);padding:72px 0 calc(var(--sh) + var(--gap) + 56px);overflow-x:clip}
 .hero .wrap{position:relative}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:44px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:stretch;margin-top:20px}
 .hero-copy{max-width:700px}
-.hero h1{font-size:clamp(3rem,6.9vw,6.2rem);line-height:.92;text-transform:uppercase}
-.hl{font-family:var(--wide);font-style:italic;font-weight:900;font-stretch:100%;letter-spacing:-.01em;text-transform:none;background:var(--mustard);padding:0 .12em;margin:0 -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero h1{font-size:clamp(3rem,6.9vw,6.2rem);line-height:.98;text-transform:uppercase}
+.hl{font-family:var(--wide);font-style:italic;font-weight:900;font-stretch:100%;letter-spacing:-.01em;text-transform:none;background:linear-gradient(var(--mustard),var(--mustard)) no-repeat 0 56%/100% 64%;padding:0 .14em;margin:0 -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero .lede{margin-top:0;max-width:30em;font-size:1.35rem;line-height:1.5;font-weight:500}
 .hero-actions{margin-top:32px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--ink);color:#fff;font-family:var(--display);font-stretch:90%;font-weight:700;font-size:1.15rem;border:3px solid var(--ink);border-radius:12px;text-decoration:none;transition:transform .12s,box-shadow .12s,background .12s}
@@ -95,13 +95,13 @@ section{padding:92px 0;border-bottom:3px solid var(--ink)}
 .head-photo{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
 .head-photo>div{flex:1;min-width:0}
 
-.polas{position:relative;width:100%;max-width:440px;justify-self:end;aspect-ratio:1/1.1;z-index:1}
+.polas{position:relative;width:100%;max-width:440px;justify-self:end;aspect-ratio:1/.92;z-index:1}
 .pola{margin:0;background:#fff;padding:3.2% 3.2% 11%;box-shadow:0 18px 34px rgba(10,20,60,.3),0 2px 6px rgba(10,20,60,.22);transform:rotate(var(--r,0deg));transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
 .pola img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .pola:hover{transform:rotate(0deg) translateY(-8px) scale(1.03);box-shadow:0 26px 44px rgba(10,20,60,.34),0 2px 6px rgba(10,20,60,.22);z-index:7}
 .polas .pola{position:absolute;animation:drop .9s cubic-bezier(.2,.9,.3,1.15) backwards}
 .p1{--r:-5deg;left:0;top:2%;width:58%}
-.p2{--r:4.5deg;right:0;top:19%;width:63%;z-index:2;animation-delay:.15s!important}
+.p2{--r:4.5deg;right:0;top:17%;width:63%;z-index:2;animation-delay:.15s!important}
 .p3{--r:-2deg;left:11%;bottom:0;width:58%;z-index:3;animation-delay:.3s!important}
 .p2 img,.p3 img{aspect-ratio:3/2}
 @keyframes drop{from{opacity:0;transform:translateY(-46px) rotate(calc(var(--r) * 2.4)) scale(.94)}}
@@ -344,7 +344,8 @@ footer a{color:#fff;text-underline-offset:3px}
 .car-stage{display:grid;border:3px solid var(--ink);border-radius:24px;overflow:hidden;background:var(--ink);color:#fff;box-shadow:10px 10px 0 var(--mustard)}
 .slide{display:grid;grid-template-columns:1.08fr 1fr}
 .slide-photo{display:grid;place-items:center;min-height:440px;padding:44px 40px;background:var(--pea);border-right:3px solid var(--ink)}
-.slide-photo .pola{width:min(100%,410px);position:relative}
+.slide-photo{position:relative;overflow:hidden}
+.slide-photo .pola{width:min(100%,400px);position:relative;z-index:1}
 .slide-text{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:44px 52px}
 .slide-text .tag{border-color:#fff;color:var(--ink)}
 .slide-text .fig{font-family:var(--display);font-weight:800;font-stretch:75%;font-size:clamp(2.8rem,5.2vw,4.8rem);line-height:.92;color:var(--mustard)}
@@ -512,6 +513,114 @@ footer{border-top:3px solid var(--ink)}
 .closing p{margin-top:16px;max-width:30em;font-size:1.25rem;line-height:1.5;font-weight:500}
 .closing .hero-actions{margin-top:28px;justify-content:center}
 .has-shelf.closing{border-bottom:0}
+
+.bills-page{padding-top:56px}
+.nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+
+
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start}
+.sign-card{margin-top:34px;max-width:420px;background:var(--mustard);border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:18px 22px 20px;transform:rotate(-1.6deg)}
+.sign-card p{font-family:var(--display);font-stretch:90%;font-weight:700;font-size:1.3rem;line-height:1.2;margin:0 0 14px}
+.sign-card .btn{min-height:44px;font-size:1rem;padding:0 20px}
+.sign-card .btn:hover{box-shadow:4px 4px 0 #fff}
+.minis{display:flex;justify-content:space-between;align-items:flex-end;width:100%;max-width:560px;margin-top:auto;padding-top:40px;--da:#5aa9ec;--db:#4592dc;--dc:#9dd3ff;--dx:#1f5fa8;--dwo:.6}
+.minis .d{display:block;height:92px;width:auto;overflow:visible;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.minis .d:nth-child(1){transform:rotate(-12deg)}
+.minis .d:nth-child(2){transform:rotate(6deg) translateY(-14px)}
+.minis .d:nth-child(3){transform:rotate(-6deg) translateY(4px)}
+.minis .d:nth-child(4){transform:rotate(9deg) translateY(-10px)}
+.minis .d:nth-child(5){transform:rotate(-9deg)}
+.minis .d:hover{transform:translateY(-12px) rotate(-6deg)}
+@media (max-width:1000px){.minis,.sign-card{display:none}.tray-fig{margin-top:44px}}
+@media (prefers-reduced-motion:reduce){.minis .d{transition:none}}
+
+.fd{position:absolute;z-index:0;pointer-events:none;--da:#4f9fe6;--db:#3d89d2;--dc:#a9d8ff;--dx:#1f5fa8;--dwo:.6}
+.fd .d{display:block;height:100%;width:auto;overflow:visible}
+.fd1{top:16px;right:14px;height:84px;transform:rotate(12deg)}
+.fd2{bottom:14px;left:12px;height:88px;transform:rotate(-14deg)}
+.fd3{bottom:16px;right:14px;height:78px;transform:rotate(8deg)}
+.fd1 .d,.fd2 .d,.fd3 .d{height:100%}
+@media (max-width:720px){.fd1{height:54px;top:10px;right:12px}.fd2{height:58px;left:12px}.fd3{height:48px;right:14px}}
+
+.study-foods{display:flex;align-items:flex-end;gap:14px;flex:none;--da:rgba(20,18,31,.2);--db:rgba(20,18,31,.3);--dc:rgba(255,255,255,.35);--dx:rgba(20,18,31,.7);--dwo:.5}
+.study-foods .d{display:block;height:56px;width:auto;overflow:visible}
+.study-foods .d:nth-child(1){transform:rotate(-10deg)}
+.study-foods .d:nth-child(2){transform:rotate(6deg) translateY(-12px)}
+.study-foods .d:nth-child(3){transform:rotate(-5deg) translateY(6px)}
+@media (max-width:1180px){.study-foods{display:none}}
+
+.head-photo{max-width:none}
+.head-foods{display:flex;flex:0 0 auto;margin-left:auto;margin-right:12px;align-items:flex-end;gap:22px;padding:0 0 8px;--da:#eaa800;--db:#d29600;--dc:#ffd861;--dx:#7d5400;--dwo:.6}
+.head-foods .d{display:block;height:76px;width:auto;overflow:visible}
+.head-foods .d:nth-child(1){transform:rotate(-10deg)}
+.head-foods .d:nth-child(2){transform:rotate(6deg) translateY(-18px)}
+.head-foods .d:nth-child(3){transform:rotate(-5deg)}
+.head-foods .d:nth-child(4){transform:rotate(9deg) translateY(-12px)}
+@media (max-width:1000px){.head-foods{display:none}.head-photo>div:not(.head-foods){flex:1}}
+
+/* Foods scale to fill the space they sit in */
+.head-foods{flex:1 1 0;min-width:0;margin:0;padding:0 0 6px;gap:0;justify-content:space-evenly;align-items:flex-end}
+.head-foods .d{height:auto;width:27%;max-width:150px;max-height:150px}
+.study-title{flex:0 1 480px;min-width:0}
+.study-foods{flex:1 1 0;min-width:0;gap:0;justify-content:space-evenly;align-items:flex-end}
+.study-foods .d{height:auto;width:27%;max-width:120px;max-height:120px}
+.minis{max-width:100%;gap:0}
+.minis .d{height:auto;width:17%;max-width:110px;max-height:110px}
+
+.about-hero .wrap{position:relative}
+.cluster{position:absolute;right:24px;top:50%;width:clamp(240px,30vw,380px);aspect-ratio:1.5/1;transform:translateY(-50%);--da:#5aa9ec;--db:#4592dc;--dc:#9dd3ff;--dx:#1f5fa8;--dwo:.6}
+.cluster .d{position:absolute;display:block;width:auto;overflow:visible}
+.cluster .d:nth-child(1){left:2%;top:26%;height:46%;transform:rotate(-16deg)}
+.cluster .d:nth-child(2){left:30%;top:0;height:50%;transform:rotate(9deg)}
+.cluster .d:nth-child(3){right:2%;top:8%;height:62%;transform:rotate(14deg)}
+.cluster .d:nth-child(4){left:42%;bottom:0;height:44%;transform:rotate(-8deg)}
+@media (max-width:900px){.cluster{display:none}}
+/* bigger scaling foods */
+.head-foods .d{width:30%;max-width:170px;max-height:170px}
+.study-title{flex:0 1 420px}
+.study-foods .d{width:30%;max-width:130px;max-height:130px}
+.minis .d{width:19%;max-width:130px;max-height:130px}
+
+.cluster{right:0;width:clamp(220px,25vw,330px)}
+.study-title{flex:0 1 380px}
+.study-foods .d{width:36%;max-width:150px;max-height:150px}
+.study-foods{padding-bottom:4px}
+.study-title{flex:0 1 440px}
+
+/* Bigger photos */
+.polas{max-width:520px}
+.team{grid-template-columns:minmax(0,520px) 1fr;gap:64px}
+.slide{grid-template-columns:1.25fr 1fr}
+.slide-photo{padding:32px 28px}
+.slide-photo .pola{width:min(100%,480px)}
+.pola.sm{width:330px}
+.head-photo>div:not(.head-pair){flex:0 1 380px}
+.head-pair{display:flex;flex:1 1 auto;justify-content:flex-end;align-items:center;padding:6px 0 14px}
+.head-pair .pola.sm{width:min(48%,330px);margin:0}
+.head-pair .pola.sm+.pola.sm{margin-left:-36px;margin-top:34px}
+.head-pair .pola.sm:hover{z-index:5}
+@media (max-width:1000px){.head-pair{justify-content:flex-start}.head-pair .pola.sm{width:min(48%,300px)}.pola.sm{width:260px}}
+@media (max-width:640px){.pola.sm{width:220px}.head-pair .pola.sm{width:46%}}
+.slide-photo .pola{width:min(100%,430px)}
+.head-photo>div:not(.head-pair){flex:0 0 340px}
+.head-pair{flex:1 1 0;min-width:0;justify-content:center}
+.head-pair .pola.sm{width:54%;max-width:400px}
+.head-pair .pola.sm+.pola.sm{margin-left:-6%;margin-top:44px}
+@media (max-width:1000px){.head-photo>div:not(.head-pair){flex:1}.head-pair{justify-content:flex-start}.head-pair .pola.sm{width:50%}}
+
+.head-photo>.head-pair{flex:1 1 0;min-width:0}
+
+.head-photo{align-items:stretch}
+.head-photo>div:not(.head-pair){display:flex;flex-direction:column;justify-content:flex-end}
+.prec-foods{display:flex;align-items:flex-end;justify-content:flex-start;gap:6px;margin:0 0 26px -6px;flex:1 1 auto;min-height:130px;--da:#eaa800;--db:#d29600;--dc:#ffd861;--dx:#7d5400;--dwo:.6}
+.prec-foods .d{display:block;width:auto;overflow:visible;flex:none}
+.prec-foods .d:nth-child(1){height:128px;transform:rotate(-16deg)}
+.prec-foods .d:nth-child(2){height:132px;transform:rotate(9deg) translateY(-18px);margin-left:-4px}
+.prec-foods .d:nth-child(3){height:122px;transform:rotate(-8deg) translateY(6px);margin-left:2px}
+@media (max-width:1000px){.prec-foods{min-height:0;flex:none}.prec-foods .d{height:84px!important}}
+.prec-foods .d:nth-child(1){height:116px}
+.prec-foods .d:nth-child(2){height:120px}
+.prec-foods .d:nth-child(3){height:108px;margin-left:-6px}
 </style>
 </head>
 <body>
@@ -521,7 +630,8 @@ footer{border-top:3px solid var(--ink)}
     <a class="logo" href="index.html"><span class="badge">30</span>Minutes NJ</a>
     <nav aria-label="Main">
       <ul class="nav">
-        <li><a href="#bills">Bills</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bills.html">Bills</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="about.html">About Us</a></li>
         <li class="minor"><a href="#contact">Contact</a></li>
@@ -540,9 +650,40 @@ footer{border-top:3px solid var(--ink)}
       <div class="hero-copy">
         <p class="lede">New Jersey law sets no minimum length for a school lunch period. Bills S4964 and A5736 would set one at 30 minutes.</p>
         <div class="hero-actions">
-          <a class="btn" href="#bills">See the bills</a>
+          <a class="btn" href="bills.html">See the bills</a>
           <a class="btn out" href="research.html">Read the research</a>
         </div>
+        <div class="sign-card">
+          <p>Add your name to the petition for a longer lunch.</p>
+          <a class="btn sm" href="https://c.org/6DrS5q6GPp" target="_blank" rel="noopener">Sign the petition</a>
+        </div>
+        <div class="minis" aria-hidden="true"><svg class="d d-pizza" viewBox="0 0 130 130" style="aspect-ratio:130/130"><path class="a" style="stroke:var(--da);stroke-width:10;stroke-linejoin:round" d="M65 122L16 36Q65 10 114 36Z"/>
+<path class="c" d="M65 106L30 46Q65 28 100 46Z"/>
+<path class="sb" style="stroke-width:14" d="M12 34Q65 4 118 34"/>
+<circle class="b" cx="48" cy="84" r="6"/><circle class="b" cx="76" cy="92" r="5"/><circle class="b" cx="84" cy="62" r="5"/>
+<circle class="x" cx="52" cy="54" r="3.6"/><circle class="x" cx="78" cy="54" r="3.6"/><path class="xs" d="M58 63q7 6 14 0"/></svg><svg class="d d-apple" viewBox="0 0 100 110" style="aspect-ratio:100/110"><path class="a" d="M50 32C36 22 10 28 10 60C10 88 30 104 50 98C70 104 90 88 90 60C90 28 64 22 50 32Z"/>
+<path class="b" d="M72 30C86 36 94 54 88 76C84 90 72 98 62 99C80 88 84 56 72 30Z"/>
+<path class="s" d="M21 50Q23 40 33 35"/>
+<path class="sb" d="M50 32Q50 18 57 8"/>
+<path class="b" d="M58 14Q74 2 88 14Q74 26 58 14Z"/>
+<circle class="x" cx="36" cy="62" r="3.8"/><circle class="x" cx="62" cy="62" r="3.8"/><path class="xs" d="M43 72q6 7 12 0"/></svg><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg><svg class="d d-sand" viewBox="0 0 150 120" style="aspect-ratio:150/120"><path class="a" d="M14 52Q14 10 75 10Q136 10 136 52Z"/>
+<path class="s" d="M28 40Q32 24 52 18"/>
+<ellipse class="w" cx="96" cy="22" rx="4" ry="2.4" transform="rotate(-20 96 22)"/><ellipse class="w" cx="114" cy="34" rx="4" ry="2.4" transform="rotate(25 114 34)"/><ellipse class="w" cx="70" cy="18" rx="4" ry="2.4" transform="rotate(10 70 18)"/>
+<circle class="x" cx="60" cy="36" r="3.6"/><circle class="x" cx="90" cy="36" r="3.6"/><path class="xs" d="M68 42q7 6 14 0"/>
+<path class="c" d="M10 48H140V56q-8.75 12-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0Z"/>
+<rect class="b" x="16" y="62" width="118" height="14" rx="7"/>
+<path class="c" d="M24 74H126V84H104L95 96L86 84H24Z"/>
+<rect class="a" x="14" y="88" width="122" height="24" rx="12"/></svg><svg class="d d-milk" viewBox="0 0 100 132" style="aspect-ratio:100/132"><path class="a" d="M18 48H82V122Q82 128 76 128H24Q18 128 18 122Z"/>
+<path class="b" d="M68 48H82V122Q82 128 76 128H68Z"/>
+<path class="c" d="M18 48L28 24H72L82 48Z"/>
+<path class="b" d="M72 24L82 48H70Z"/>
+<rect class="b" x="30" y="6" width="40" height="18" rx="3"/>
+<path class="s" d="M38 15H62"/>
+<rect class="c" x="23" y="62" width="40" height="46" rx="12"/>
+<circle class="x" cx="35" cy="80" r="3.4"/><circle class="x" cx="51" cy="80" r="3.4"/><path class="xs" d="M36 91q7 7 14 0"/></svg></div>
       </div>
       <div class="polas">
         <figure class="pola p1"><img src="photo-friends.jpg" alt="Students laugh together at a cafeteria table over lunch trays" width="1000" height="750"></figure>
@@ -562,7 +703,7 @@ footer{border-top:3px solid var(--ink)}
           <a class="tray-cdc" href="https://www.cdc.gov/school-nutrition/school-meals/time-for-lunch.html" target="_blank" rel="noopener">CDC recommends 20 minutes to eat</a>
         </div>
         <div class="tray-grid">
-          <div class="comp rest"><span class="num"><span data-count data-from="0" data-to="10" data-dur="1000" data-delay="150">10</span></span><span class="what">minutes, at most</span><span class="how">Restroom, handwashing, walking, lunch line</span></div>
+          <div class="comp rest"><span class="num"><span data-count data-from="0" data-to="10" data-dur="1000" data-delay="150">10</span></span><span class="what">minutes</span><span class="how">Restroom, handwashing, walking, lunch line</span></div>
           <div class="comp eat"><span class="num"><span data-count data-from="0" data-to="20" data-dur="1500" data-delay="150">20</span></span><span class="what">minutes seated to eat</span><span class="how">What is left after the first 10</span></div>
         </div>
         <div class="ruler" aria-hidden="true">
@@ -626,7 +767,7 @@ footer{border-top:3px solid var(--ink)}
       <div class="stat">
         <span class="n"><span data-count data-from="0" data-to="6">6</span></span>
         <p>bills in the Legislature ask New Jersey to set a minimum lunch period.</p>
-        <a href="#bills">See the bills</a>
+        <a href="bills.html">See the bills</a>
       </div>
       <div class="stat">
         <span class="n"><span data-count data-from="0" data-to="20">20</span></span>
@@ -726,98 +867,6 @@ footer{border-top:3px solid var(--ink)}
 <circle class="x" cx="35" cy="80" r="3.4"/><circle class="x" cx="51" cy="80" r="3.4"/><path class="xs" d="M36 91q7 7 14 0"/></svg></div></div>
 </section>
 
-<section id="bills">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>The lunch period bills in the Legislature</h2>
-      <p>Six bills now ask New Jersey to set a minimum lunch period. They come in three pairs, one bill in each chamber. S4964 and A5736 are the bills we are working to pass.</p>
-    </div>
-
-    <div class="table-wrap">
-    <table class="bills">
-      <colgroup><col class="c-bill"><col class="c-spon"><col class="c-intro"><col class="c-comm"></colgroup>
-      <caption style="position:absolute;left:-9999px">New Jersey lunch period bills, 2026 session</caption>
-      <thead>
-        <tr><th scope="col">Bill</th><th scope="col">Sponsor</th><th scope="col">Introduced</th><th scope="col">Committee</th></tr>
-      </thead>
-
-      <tbody class="ours">
-        <tr><th class="group" colspan="4" scope="colgroup">Our bills<small>All students. A lunch period of at least 30 minutes.</small></th></tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/S4964" target="_blank" rel="noopener">S4964</a></td>
-          <td data-label="Sponsor">Sen. Vin Gopal (<span class="nb">D-11</span>)</td>
-          <td data-label="Introduced">November 23, 2026</td>
-          <td data-label="Committee">Senate Education</td>
-        </tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/A5736" target="_blank" rel="noopener">A5736</a></td>
-          <td data-label="Sponsor">Asw. Verlina Reynolds-Jackson (<span class="nb">D-15</span>)</td>
-          <td data-label="Introduced">October 29, 2026</td>
-          <td data-label="Committee">Assembly Education</td>
-        </tr>
-      </tbody>
-    </table>
-    </div>
-
-    <div class="table-wrap gap">
-    <table class="bills">
-      <colgroup><col class="c-bill"><col class="c-spon"><col class="c-intro"><col class="c-comm"></colgroup>
-      <caption style="position:absolute;left:-9999px">More New Jersey lunch period bills, 2026 session</caption>
-      <tbody class="second">
-        <tr><th class="group" colspan="4" scope="colgroup">Second pair<small>All students. A lunch period of at least 30 seated minutes.</small></th></tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/S4989" target="_blank" rel="noopener">S4989</a></td>
-          <td data-label="Sponsor">Sens. Benjie Wimberly (<span class="nb">D-35</span>) and Linda Greenstein (<span class="nb">D-14</span>)</td>
-          <td data-label="Introduced">November 30, 2026</td>
-          <td data-label="Committee">Senate Education</td>
-        </tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/A5824" target="_blank" rel="noopener">A5824</a></td>
-          <td data-label="Sponsor">Asw. Tennille McCoy (<span class="nb">D-14</span>)</td>
-          <td data-label="Introduced">November 16, 2026</td>
-          <td data-label="Committee">Assembly Children, Families and Food Security</td>
-        </tr>
-      </tbody>
-
-      <tbody class="third">
-        <tr><th class="group" colspan="4" scope="colgroup">Third pair<small>Grades K-8 only. At least 30 seated minutes of lunch plus 20 minutes of recess.</small></th></tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/S4979" target="_blank" rel="noopener">S4979</a></td>
-          <td data-label="Sponsor">Sen. Anthony Bucco (<span class="nb">R-25</span>)</td>
-          <td data-label="Introduced">November 30, 2026</td>
-          <td data-label="Committee">Senate Education</td>
-        </tr>
-        <tr class="row">
-          <td data-label="Bill"><a class="billno" href="https://www.njleg.state.nj.us/bill-search/2026/A5266" target="_blank" rel="noopener">A5266</a></td>
-          <td data-label="Sponsor">Matches S4979</td>
-          <td data-label="Introduced">June 15, 2026</td>
-          <td data-label="Committee">Assembly Education</td>
-        </tr>
-      </tbody>
-    </table>
-    </div>
-    <p class="note">Select a bill number to open its page on the New Jersey Legislature website. Introduction dates and committee referrals come from the Legislature and from <a href="https://legiscan.com/NJ/bill/A5736/2026" target="_blank" rel="noopener">LegiScan</a>.</p>
-
-    <div class="split">
-      <div class="card">
-        <h3>What our bills require</h3>
-        <ul>
-          <li>A lunch period of at least 30 minutes on every full school day, starting the first full school year after the bill becomes law.</li>
-          <li>No student attends more than five hours of instruction without a lunch period.</li>
-          <li>Lunch cannot be combined with the 20-minute recess that grades K-5 already receive.</li>
-          <li>Half-day programs are exempt.</li>
-        </ul>
-        <p class="note">Source: <a href="https://pub.njleg.gov/bills/2026/A6000/5736_I1.HTM" target="_blank" rel="noopener">text of A5736 as introduced</a>.</p>
-      </div>
-      <div class="card tint">
-        <h3>Why we count the whole period</h3>
-        <p>A seated-minutes rule depends on how fast the lunch line moves. In a study of a 25-minute lunch period, students at the back of the line had 12.4 minutes to eat. Students at the front had 17.8.</p>
-        <p>A period of 30 minutes, counted from the start, is simple to schedule and simple to check. The CDC links enough seat time to schools that give at least 30 minutes for lunch.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="gallery has-shelf" id="findings">
   <div class="wrap">
     <h2>What short lunches do</h2>
@@ -825,7 +874,19 @@ footer{border-top:3px solid var(--ink)}
     <div class="car" role="group" aria-roledescription="carousel" aria-label="Findings with photos">
       <div class="car-stage">
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:-3deg"><img src="photo-sandwiches.jpg" alt="Four students sit together eating sandwiches and fruit at lunch" width="540" height="360" loading="lazy" style="object-position:50% 40%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-pizza" viewBox="0 0 130 130" style="aspect-ratio:130/130"><path class="a" style="stroke:var(--da);stroke-width:10;stroke-linejoin:round" d="M65 122L16 36Q65 10 114 36Z"/>
+<path class="c" d="M65 106L30 46Q65 28 100 46Z"/>
+<path class="sb" style="stroke-width:14" d="M12 34Q65 4 118 34"/>
+<circle class="b" cx="48" cy="84" r="6"/><circle class="b" cx="76" cy="92" r="5"/><circle class="b" cx="84" cy="62" r="5"/>
+<circle class="x" cx="52" cy="54" r="3.6"/><circle class="x" cx="78" cy="54" r="3.6"/><path class="xs" d="M58 63q7 6 14 0"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-apple" viewBox="0 0 100 110" style="aspect-ratio:100/110"><path class="a" d="M50 32C36 22 10 28 10 60C10 88 30 104 50 98C70 104 90 88 90 60C90 28 64 22 50 32Z"/>
+<path class="b" d="M72 30C86 36 94 54 88 76C84 90 72 98 62 99C80 88 84 56 72 30Z"/>
+<path class="s" d="M21 50Q23 40 33 35"/>
+<path class="sb" d="M50 32Q50 18 57 8"/>
+<path class="b" d="M58 14Q74 2 88 14Q74 26 58 14Z"/>
+<circle class="x" cx="36" cy="62" r="3.8"/><circle class="x" cx="62" cy="62" r="3.8"/><path class="xs" d="M43 72q6 7 12 0"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg></span><figure class="pola" style="--r:-3deg"><img src="photo-sandwiches.jpg" alt="Four students sit together eating sandwiches and fruit at lunch" width="540" height="360" loading="lazy" style="object-position:50% 40%"></figure></div>
           <div class="slide-text">
             <span class="tag t-tomato">CDC guidance</span>
             <div class="fig">20 minutes</div>
@@ -834,7 +895,24 @@ footer{border-top:3px solid var(--ink)}
           </div>
         </article>
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:3deg"><img src="photo-line.jpg" alt="Students wait in a cafeteria serving line while staff serve food" width="1000" height="667" loading="lazy" style="object-position:40% 50%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-milk" viewBox="0 0 100 132" style="aspect-ratio:100/132"><path class="a" d="M18 48H82V122Q82 128 76 128H24Q18 128 18 122Z"/>
+<path class="b" d="M68 48H82V122Q82 128 76 128H68Z"/>
+<path class="c" d="M18 48L28 24H72L82 48Z"/>
+<path class="b" d="M72 24L82 48H70Z"/>
+<rect class="b" x="30" y="6" width="40" height="18" rx="3"/>
+<path class="s" d="M38 15H62"/>
+<rect class="c" x="23" y="62" width="40" height="46" rx="12"/>
+<circle class="x" cx="35" cy="80" r="3.4"/><circle class="x" cx="51" cy="80" r="3.4"/><path class="xs" d="M36 91q7 7 14 0"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-sand" viewBox="0 0 150 120" style="aspect-ratio:150/120"><path class="a" d="M14 52Q14 10 75 10Q136 10 136 52Z"/>
+<path class="s" d="M28 40Q32 24 52 18"/>
+<ellipse class="w" cx="96" cy="22" rx="4" ry="2.4" transform="rotate(-20 96 22)"/><ellipse class="w" cx="114" cy="34" rx="4" ry="2.4" transform="rotate(25 114 34)"/><ellipse class="w" cx="70" cy="18" rx="4" ry="2.4" transform="rotate(10 70 18)"/>
+<circle class="x" cx="60" cy="36" r="3.6"/><circle class="x" cx="90" cy="36" r="3.6"/><path class="xs" d="M68 42q7 6 14 0"/>
+<path class="c" d="M10 48H140V56q-8.75 12-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0Z"/>
+<rect class="b" x="16" y="62" width="118" height="14" rx="7"/>
+<path class="c" d="M24 74H126V84H104L95 96L86 84H24Z"/>
+<rect class="a" x="14" y="88" width="122" height="24" rx="12"/></svg></span><figure class="pola" style="--r:3deg"><img src="photo-line.jpg" alt="Students wait in a cafeteria serving line while staff serve food" width="1000" height="667" loading="lazy" style="object-position:40% 50%"></figure></div>
           <div class="slide-text">
             <span class="tag t-pea">Elementary students</span>
             <div class="fig">12.4 vs 17.8 minutes</div>
@@ -843,7 +921,22 @@ footer{border-top:3px solid var(--ink)}
           </div>
         </article>
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:-2.5deg"><img src="photo-milk.jpg" alt="Students laugh at a long cafeteria table with trays and milk cartons" width="750" height="393" loading="lazy" style="object-position:60% 50%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-apple" viewBox="0 0 100 110" style="aspect-ratio:100/110"><path class="a" d="M50 32C36 22 10 28 10 60C10 88 30 104 50 98C70 104 90 88 90 60C90 28 64 22 50 32Z"/>
+<path class="b" d="M72 30C86 36 94 54 88 76C84 90 72 98 62 99C80 88 84 56 72 30Z"/>
+<path class="s" d="M21 50Q23 40 33 35"/>
+<path class="sb" d="M50 32Q50 18 57 8"/>
+<path class="b" d="M58 14Q74 2 88 14Q74 26 58 14Z"/>
+<circle class="x" cx="36" cy="62" r="3.8"/><circle class="x" cx="62" cy="62" r="3.8"/><path class="xs" d="M43 72q6 7 12 0"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-plate" viewBox="0 0 190 120" style="aspect-ratio:190/120"><circle class="b" cx="95" cy="64" r="52"/>
+<circle class="a" cx="95" cy="60" r="52"/>
+<circle class="c" cx="95" cy="60" r="36"/>
+<path class="s" d="M58 38Q70 24 92 20"/>
+<circle class="x" cx="83" cy="54" r="3.8"/><circle class="x" cx="107" cy="54" r="3.8"/><path class="xs" d="M86 66q9 8 18 0"/>
+<path class="b" d="M14 20h5v22h4V20h5v22h4V20h5v24q0 10-9 12v50h-6V56q-9-2-9-12Z" transform="translate(-4 0)"/>
+<path class="b" d="M166 18q16 12 12 44h-6v46h-8V18Z"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-pizza" viewBox="0 0 130 130" style="aspect-ratio:130/130"><path class="a" style="stroke:var(--da);stroke-width:10;stroke-linejoin:round" d="M65 122L16 36Q65 10 114 36Z"/>
+<path class="c" d="M65 106L30 46Q65 28 100 46Z"/>
+<path class="sb" style="stroke-width:14" d="M12 34Q65 4 118 34"/>
+<circle class="b" cx="48" cy="84" r="6"/><circle class="b" cx="76" cy="92" r="5"/><circle class="b" cx="84" cy="62" r="5"/>
+<circle class="x" cx="52" cy="54" r="3.6"/><circle class="x" cx="78" cy="54" r="3.6"/><path class="xs" d="M58 63q7 6 14 0"/></svg></span><figure class="pola" style="--r:-2.5deg"><img src="photo-milk.jpg" alt="Students laugh at a long cafeteria table with trays and milk cartons" width="750" height="393" loading="lazy" style="object-position:60% 50%"></figure></div>
           <div class="slide-text">
             <span class="tag t-pea">Elementary students</span>
             <div class="fig">43.5% vs 27.2%</div>
@@ -852,7 +945,24 @@ footer{border-top:3px solid var(--ink)}
           </div>
         </article>
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:3.5deg"><img src="photo-tables.jpg" alt="Young students eat lunch at long tables in a school gym" width="538" height="720" loading="lazy" style="object-position:50% 55%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-sand" viewBox="0 0 150 120" style="aspect-ratio:150/120"><path class="a" d="M14 52Q14 10 75 10Q136 10 136 52Z"/>
+<path class="s" d="M28 40Q32 24 52 18"/>
+<ellipse class="w" cx="96" cy="22" rx="4" ry="2.4" transform="rotate(-20 96 22)"/><ellipse class="w" cx="114" cy="34" rx="4" ry="2.4" transform="rotate(25 114 34)"/><ellipse class="w" cx="70" cy="18" rx="4" ry="2.4" transform="rotate(10 70 18)"/>
+<circle class="x" cx="60" cy="36" r="3.6"/><circle class="x" cx="90" cy="36" r="3.6"/><path class="xs" d="M68 42q7 6 14 0"/>
+<path class="c" d="M10 48H140V56q-8.75 12-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0Z"/>
+<rect class="b" x="16" y="62" width="118" height="14" rx="7"/>
+<path class="c" d="M24 74H126V84H104L95 96L86 84H24Z"/>
+<rect class="a" x="14" y="88" width="122" height="24" rx="12"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-milk" viewBox="0 0 100 132" style="aspect-ratio:100/132"><path class="a" d="M18 48H82V122Q82 128 76 128H24Q18 128 18 122Z"/>
+<path class="b" d="M68 48H82V122Q82 128 76 128H68Z"/>
+<path class="c" d="M18 48L28 24H72L82 48Z"/>
+<path class="b" d="M72 24L82 48H70Z"/>
+<rect class="b" x="30" y="6" width="40" height="18" rx="3"/>
+<path class="s" d="M38 15H62"/>
+<rect class="c" x="23" y="62" width="40" height="46" rx="12"/>
+<circle class="x" cx="35" cy="80" r="3.4"/><circle class="x" cx="51" cy="80" r="3.4"/><path class="xs" d="M36 91q7 7 14 0"/></svg></span><figure class="pola" style="--r:3.5deg"><img src="photo-tables.jpg" alt="Young students eat lunch at long tables in a school gym" width="538" height="720" loading="lazy" style="object-position:50% 55%"></figure></div>
           <div class="slide-text">
             <span class="tag t-mustard">Randomized trial</span>
             <div class="fig">11 and 14 points</div>
@@ -861,7 +971,23 @@ footer{border-top:3px solid var(--ink)}
           </div>
         </article>
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:-3deg"><img src="photo-cafeteria.jpg" alt="A crowded school cafeteria with students seated at long tables" width="1000" height="750" loading="lazy" style="object-position:50% 60%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-sand" viewBox="0 0 150 120" style="aspect-ratio:150/120"><path class="a" d="M14 52Q14 10 75 10Q136 10 136 52Z"/>
+<path class="s" d="M28 40Q32 24 52 18"/>
+<ellipse class="w" cx="96" cy="22" rx="4" ry="2.4" transform="rotate(-20 96 22)"/><ellipse class="w" cx="114" cy="34" rx="4" ry="2.4" transform="rotate(25 114 34)"/><ellipse class="w" cx="70" cy="18" rx="4" ry="2.4" transform="rotate(10 70 18)"/>
+<circle class="x" cx="60" cy="36" r="3.6"/><circle class="x" cx="90" cy="36" r="3.6"/><path class="xs" d="M68 42q7 6 14 0"/>
+<path class="c" d="M10 48H140V56q-8.75 12-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0t-17.5 0Z"/>
+<rect class="b" x="16" y="62" width="118" height="14" rx="7"/>
+<path class="c" d="M24 74H126V84H104L95 96L86 84H24Z"/>
+<rect class="a" x="14" y="88" width="122" height="24" rx="12"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-pizza" viewBox="0 0 130 130" style="aspect-ratio:130/130"><path class="a" style="stroke:var(--da);stroke-width:10;stroke-linejoin:round" d="M65 122L16 36Q65 10 114 36Z"/>
+<path class="c" d="M65 106L30 46Q65 28 100 46Z"/>
+<path class="sb" style="stroke-width:14" d="M12 34Q65 4 118 34"/>
+<circle class="b" cx="48" cy="84" r="6"/><circle class="b" cx="76" cy="92" r="5"/><circle class="b" cx="84" cy="62" r="5"/>
+<circle class="x" cx="52" cy="54" r="3.6"/><circle class="x" cx="78" cy="54" r="3.6"/><path class="xs" d="M58 63q7 6 14 0"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-apple" viewBox="0 0 100 110" style="aspect-ratio:100/110"><path class="a" d="M50 32C36 22 10 28 10 60C10 88 30 104 50 98C70 104 90 88 90 60C90 28 64 22 50 32Z"/>
+<path class="b" d="M72 30C86 36 94 54 88 76C84 90 72 98 62 99C80 88 84 56 72 30Z"/>
+<path class="s" d="M21 50Q23 40 33 35"/>
+<path class="sb" d="M50 32Q50 18 57 8"/>
+<path class="b" d="M58 14Q74 2 88 14Q74 26 58 14Z"/>
+<circle class="x" cx="36" cy="62" r="3.8"/><circle class="x" cx="62" cy="62" r="3.8"/><path class="xs" d="M43 72q6 7 12 0"/></svg></span><figure class="pola" style="--r:-3deg"><img src="photo-cafeteria.jpg" alt="A crowded school cafeteria with students seated at long tables" width="1000" height="750" loading="lazy" style="object-position:50% 60%"></figure></div>
           <div class="slide-text">
             <span class="tag t-blue">Secondary students</span>
             <div class="fig">6,693 students</div>
@@ -870,12 +996,28 @@ footer{border-top:3px solid var(--ink)}
           </div>
         </article>
         <article class="slide">
-          <div class="slide-photo"><figure class="pola" style="--r:2.5deg"><img src="photo-friends.jpg" alt="Students laugh together at a cafeteria table over lunch trays" width="1000" height="750" loading="lazy" style="object-position:55% 40%"></figure></div>
+          <div class="slide-photo"><span class="fd fd1" aria-hidden="true"><svg class="d d-plate" viewBox="0 0 190 120" style="aspect-ratio:190/120"><circle class="b" cx="95" cy="64" r="52"/>
+<circle class="a" cx="95" cy="60" r="52"/>
+<circle class="c" cx="95" cy="60" r="36"/>
+<path class="s" d="M58 38Q70 24 92 20"/>
+<circle class="x" cx="83" cy="54" r="3.8"/><circle class="x" cx="107" cy="54" r="3.8"/><path class="xs" d="M86 66q9 8 18 0"/>
+<path class="b" d="M14 20h5v22h4V20h5v22h4V20h5v24q0 10-9 12v50h-6V56q-9-2-9-12Z" transform="translate(-4 0)"/>
+<path class="b" d="M166 18q16 12 12 44h-6v46h-8V18Z"/></svg></span><span class="fd fd2" aria-hidden="true"><svg class="d d-milk" viewBox="0 0 100 132" style="aspect-ratio:100/132"><path class="a" d="M18 48H82V122Q82 128 76 128H24Q18 128 18 122Z"/>
+<path class="b" d="M68 48H82V122Q82 128 76 128H68Z"/>
+<path class="c" d="M18 48L28 24H72L82 48Z"/>
+<path class="b" d="M72 24L82 48H70Z"/>
+<rect class="b" x="30" y="6" width="40" height="18" rx="3"/>
+<path class="s" d="M38 15H62"/>
+<rect class="c" x="23" y="62" width="40" height="46" rx="12"/>
+<circle class="x" cx="35" cy="80" r="3.4"/><circle class="x" cx="51" cy="80" r="3.4"/><path class="xs" d="M36 91q7 7 14 0"/></svg></span><span class="fd fd3" aria-hidden="true"><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg></span><figure class="pola" style="--r:2.5deg"><img src="photo-friends.jpg" alt="Students laugh together at a cafeteria table over lunch trays" width="1000" height="750" loading="lazy" style="object-position:55% 40%"></figure></div>
           <div class="slide-text">
             <span class="tag t-pea">New Jersey</span>
             <div class="fig">No minimum</div>
             <p>New Jersey law sets no minimum lunch period. Bills S4964 and A5736 would set one at 30 minutes.</p>
-            <p class="slide-src"><a href="#bills">See the bills</a></p>
+            <p class="slide-src"><a href="bills.html">See the bills</a></p>
           </div>
         </article>
       </div>
@@ -926,10 +1068,26 @@ footer{border-top:3px solid var(--ink)}
   <div class="wrap">
     <div class="sec-head head-photo">
       <div>
+        <div class="prec-foods" aria-hidden="true"><svg class="d d-pizza" viewBox="0 0 130 130" style="aspect-ratio:130/130"><path class="a" style="stroke:var(--da);stroke-width:10;stroke-linejoin:round" d="M65 122L16 36Q65 10 114 36Z"/>
+<path class="c" d="M65 106L30 46Q65 28 100 46Z"/>
+<path class="sb" style="stroke-width:14" d="M12 34Q65 4 118 34"/>
+<circle class="b" cx="48" cy="84" r="6"/><circle class="b" cx="76" cy="92" r="5"/><circle class="b" cx="84" cy="62" r="5"/>
+<circle class="x" cx="52" cy="54" r="3.6"/><circle class="x" cx="78" cy="54" r="3.6"/><path class="xs" d="M58 63q7 6 14 0"/></svg><svg class="d d-apple" viewBox="0 0 100 110" style="aspect-ratio:100/110"><path class="a" d="M50 32C36 22 10 28 10 60C10 88 30 104 50 98C70 104 90 88 90 60C90 28 64 22 50 32Z"/>
+<path class="b" d="M72 30C86 36 94 54 88 76C84 90 72 98 62 99C80 88 84 56 72 30Z"/>
+<path class="s" d="M21 50Q23 40 33 35"/>
+<path class="sb" d="M50 32Q50 18 57 8"/>
+<path class="b" d="M58 14Q74 2 88 14Q74 26 58 14Z"/>
+<circle class="x" cx="36" cy="62" r="3.8"/><circle class="x" cx="62" cy="62" r="3.8"/><path class="xs" d="M43 72q6 7 12 0"/></svg><svg class="d d-cookie" viewBox="0 0 110 110" style="aspect-ratio:110/110"><path class="b" transform="translate(3 4)" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<path class="a" d="M55 8C80 6 100 26 100 52C92 52 90 62 100 66C94 88 76 102 54 102C28 102 8 82 8 56C8 30 28 10 55 8Z"/>
+<circle class="b" cx="30" cy="34" r="6"/><circle class="b" cx="74" cy="28" r="5"/><circle class="b" cx="30" cy="76" r="5"/><circle class="b" cx="72" cy="82" r="6"/><circle class="b" cx="54" cy="94" r="0"/>
+<circle class="x" cx="40" cy="54" r="3.6"/><circle class="x" cx="66" cy="54" r="3.6"/><path class="xs" d="M44 64q9 9 18 0"/></svg></div>
         <h2>Where this has been tried</h2>
         <p>We looked for places that already set a minimum or came close.</p>
       </div>
-      <figure class="pola sm" style="--r:-3deg"><img src="photo-cafeteria.jpg" alt="A crowded school cafeteria with students seated at long tables" width="1000" height="750" loading="lazy"></figure>
+      <div class="head-pair">
+        <figure class="pola sm" style="--r:-3.5deg"><img src="photo-cafeteria.jpg" alt="A crowded school cafeteria with students seated at long tables" width="1000" height="750" loading="lazy"></figure>
+        <figure class="pola sm" style="--r:3deg"><img src="photo-milk.jpg" alt="Students laugh at a long cafeteria table with trays and milk cartons" width="750" height="393" loading="lazy" style="object-position:60% 50%"></figure>
+      </div>
     </div>
     <div class="ev-grid">
       <div class="ev">
@@ -1044,7 +1202,7 @@ footer{border-top:3px solid var(--ink)}
       <div>
         <h2>Pages</h2>
         <ul>
-          <li><a href="#bills">Bills</a></li>
+          <li><a href="bills.html">Bills</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="about.html">About Us</a></li>
         </ul>
