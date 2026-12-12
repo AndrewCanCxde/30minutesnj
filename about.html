@@ -589,8 +589,7 @@ footer{border-top:3px solid var(--ink)}
 
 /* Bigger photos */
 .polas{max-width:520px}
-.team{grid-template-columns:minmax(0,520px) 1fr;gap:64px}
-.slide{grid-template-columns:1.25fr 1fr}
+@media (min-width:1001px){.team{grid-template-columns:minmax(0,520px) 1fr;gap:64px}.slide{grid-template-columns:1.25fr 1fr}}
 .slide-photo{padding:32px 28px}
 .slide-photo .pola{width:min(100%,480px)}
 .pola.sm{width:330px}
@@ -621,6 +620,40 @@ footer{border-top:3px solid var(--ink)}
 .prec-foods .d:nth-child(1){height:116px}
 .prec-foods .d:nth-child(2){height:120px}
 .prec-foods .d:nth-child(3){height:108px;margin-left:-6px}
+.study-head .pola.sm{width:400px}
+@media (max-width:1000px){.study-head .pola.sm{width:300px}}
+@media (max-width:640px){.study-head .pola.sm{width:240px}}
+
+/* Phone fixes */
+@media (max-width:1000px){
+  .team{grid-template-columns:minmax(0,1fr);gap:32px}
+  .slide{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  .sticker{width:118px;height:118px;right:-2%;top:-5%;box-shadow:4px 4px 0 var(--ink)}
+  .sticker .n{font-size:3.2rem}
+  .sticker .u{font-size:.95rem;margin-top:4px}
+  .sticker .s{font-size:.7rem}
+  .polas{max-width:100%}
+}
+@media (max-width:640px){
+  .nav .minor{display:none}
+}
+@media (max-width:1000px){.study-title{flex:none}}
+.about-hero{overflow:hidden;overflow:clip}
+.lede strong{font-weight:800}
+
+/* Secondary bills */
+.more-head{margin-top:64px}
+.more-head h2{font-size:clamp(1.5rem,2.6vw,1.9rem);color:var(--muted)}
+.more-head p{margin-top:8px;max-width:38em;color:var(--muted);font-size:1.05rem}
+.table-wrap.secondary{margin-top:20px;border-width:2px;border-color:#8a88a6;border-radius:16px;box-shadow:none;background:#f6f5fb}
+.secondary .bills th,.secondary .bills td{padding:12px 16px;font-size:.93rem;color:#33314a;border-bottom-color:#dddbec}
+.secondary .bills th.group{font-size:1.05rem;color:#33314a;border-bottom:2px solid #b9b7d0;background:#ebe9f5!important}
+.secondary .bills th.group small{font-size:.88rem;font-weight:500}
+.secondary .bills tbody+tbody th.group{border-top:2px solid #b9b7d0}
+.secondary .bills .billno{font-size:.95rem;border-width:2px;background:#fff;border-color:#8a88a6}
+@media (max-width:1000px){.more-head{margin-top:48px}}
 </style>
 </head>
 <body>
@@ -631,7 +664,7 @@ footer{border-top:3px solid var(--ink)}
     <nav aria-label="Main">
       <ul class="nav">
         <li><a href="index.html">Home</a></li>
-        <li><a href="bills.html">Bills</a></li>
+        <li><a href="bills.html">Our Bills</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="about.html">About Us</a></li>
         <li class="minor"><a href="index.html#contact">Contact</a></li>
@@ -697,7 +730,7 @@ footer{border-top:3px solid var(--ink)}
       <div>
         <h2>Pages</h2>
         <ul>
-          <li><a href="bills.html">Bills</a></li>
+          <li><a href="bills.html">Our Bills</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="about.html">About Us</a></li>
         </ul>
